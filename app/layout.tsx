@@ -6,10 +6,22 @@ import "@house/tokens/theme.css";
 import "@house/react/styles.css";
 import "./globals.css";
 
+const description =
+  "Upload documents, monitor long-running AI extraction jobs in real time, and review structured fields in a searchable document workspace.";
+
 export const metadata: Metadata = {
-  title: "Document Intelligence Console",
-  description:
-    "Operator console for long running document processing jobs: upload, stream progress, review and approve extracted fields.",
+  title: "AI Document Intelligence Console",
+  description,
+  openGraph: {
+    title: "AI Document Intelligence Console",
+    description,
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "AI Document Intelligence Console",
+    description,
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
